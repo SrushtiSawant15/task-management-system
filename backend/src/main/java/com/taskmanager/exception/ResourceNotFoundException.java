@@ -1,0 +1,5 @@
+package com.taskmanager.exception;
+
+public class ResourceNotFoundException {
+
+}

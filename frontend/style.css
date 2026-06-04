@@ -1,0 +1,117 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+
+    height:100vh;
+
+    background:linear-gradient(
+        135deg,
+        #2563eb,
+        #1e40af
+    );
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+}
+
+.hero{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+}
+
+.hero-content{
+
+    text-align:center;
+
+    color:white;
+
+    max-width:700px;
+}
+
+.hero-content h1{
+
+    font-size:4rem;
+
+    margin-bottom:20px;
+}
+
+.hero-content p{
+
+    font-size:1.3rem;
+
+    line-height:1.8;
+
+    margin-bottom:40px;
+
+    opacity:.95;
+}
+
+.buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+}
+
+.buttons button{
+
+    padding:14px 35px;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.login-btn{
+
+    background:white;
+
+    color:#2563eb;
+}
+
+.login-btn:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+.register-btn{
+
+    background:#10b981;
+
+    color:white;
+}
+
+.register-btn:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
